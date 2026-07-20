@@ -1,0 +1,11 @@
+[project]
+name = "fft-mult"
+version = "0.1.0"
+description = "Empirical complexity benchmark comparing DFT O(n²) vs FFT O(n log n) for integer multiplication via polynomial convolution"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "matplotlib>=3.11.1",
+    "python-dotenv>=1.0",
+    "scipy>=1.17.0",
+]

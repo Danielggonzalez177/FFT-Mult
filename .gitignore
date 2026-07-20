@@ -1,0 +1,19 @@
+# Jupyter notebooks (used for exploration only)
+*.ipynb
+
+# Environment variables
+.env
+
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# OS
+.DS_Store
